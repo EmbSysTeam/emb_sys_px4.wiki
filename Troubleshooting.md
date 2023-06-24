@@ -6,3 +6,8 @@
 
 **解决办法：** 通过[SWD](https://docs.px4.io/main/en/flight_controller/pixhawk.html#swd-port)端口重新烧录对应的bootloader。具体步骤参考：http://pix.rctoysky.com/how-to-update-bootloader-for-pixhawk-with-jlink-swd.html
 文中用到的两个文件均上传至：链接：https://pan.baidu.com/s/1l1XM6flojCtJ2OeAHOtoYQ 提取码：rzoz。
+
+参考焊接方式：
+![焊接图 | 300](./asset/troubleshooting_soldering.jpg)
+连线方式：
+![接线图 | 300](asset/troubleshooting_wiring.jpg)
